@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-calcutta-resume-template?ref=github)
 
-![IIM Calcutta Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22137-7c86-7489-a8b3-da153adf7e13/1796187243019.webp)
+![IIM Calcutta Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22137-7c86-7489-a8b3-da153adf7e13/1796187243019.webp)
 
 [Download the sample PDF](iim-calcutta-resume-template.pdf)
 

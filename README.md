@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-calcutta-resume-template?ref=github)
 
-![IIM Calcutta Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22137-7c86-7489-a8b3-da153adf7e13/1796187243019.webp)
+![IIM Calcutta Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22137-7c86-7489-a8b3-da153adf7e13/1798127104349.webp)
 
 [Download the sample PDF](iim-calcutta-resume-template.pdf)
 
@@ -12,6 +12,14 @@ IIM Calcutta Resume Template. A two-page A4 academic-style resume for IIM Calcut
 - Education table, academic achievements, work experience
 - Fellowships and internships, publications and paper presentations
 - Conferences, workshops and short courses, language and other details
+
+## Who this is for
+
+Students and graduates of IIM Calcutta writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+IIM Calcutta resume template, IIM Calcutta resume, IIM Calcutta CV, A4 resume template, free resume template, resume PDF download, online resume builder.
 
 ## What is Transform Resume
 
